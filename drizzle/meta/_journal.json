@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1798551119798,
+      "tag": "0000_furry_imperial_guard",
+      "breakpoints": true
+    }
+  ]
+}
